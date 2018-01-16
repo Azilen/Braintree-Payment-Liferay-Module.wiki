@@ -76,29 +76,30 @@ To implement this ready to use Braintree Payment Integration Component you need 
 5.	Restart server.
 6.	Application is deployed successfully. you can use it as per your requirement.
 7.	Set service fee amount from braintree_payment_integration portlet configuration page.
+
 Services:-
 1. /o/rest/payment/braintree/transaction/searchByCustomer/{customerId}
-  * Parameter:-customerID
-  * Response:-Json
+* Parameter:-customerID
+* Response:-Json
 2. /o/rest/payment/braintree/transaction/search/{transactionID}
-Parameter:-transactionID
-Response:-Json
-3.	/o/rest/payment/braintree/transaction/cancel/{transactionID}
+* Parameter:-transactionID
+* Response:-Json
+3. /o/rest/payment/braintree/transaction/cancel/{transactionID}
 If transaction is in SETTELED state then it will be refunded,otherwise it will be cancelled.
-Parameter:-transactionID
-Response:-Json
-4.	/o/rest/payment/braintree /merchant/search/{emailAddress}
-Parameter:-merchant emailAddress
-Response:-Json
-5.	/o/rest/payment/braintree/merchant/find/{merchantID}
-Parameter:-merchant ID
-Response:-Json
-6.	/o/rest/payment/braintree /customer/find/{customerID}
-Parameter:-customer ID
-Response:-Json
-7.	/o/rest/payment/braintree/customer/search/{emailAddress}{firstName}
-Parameter:-emailAddress(required),firstName(optional)
-Response:-json
+* Parameter:-transactionID
+* Response:-Json
+4. /o/rest/payment/braintree /merchant/search/{emailAddress}
+* Parameter:-merchant emailAddress
+* Response:-Json
+5. /o/rest/payment/braintree/merchant/find/{merchantID}
+* Parameter:-merchant ID
+* Response:-Json
+6. /o/rest/payment/braintree /customer/find/{customerID}
+* Parameter:-customer ID
+* Response:-Json
+7. /o/rest/payment/braintree/customer/search/{emailAddress}{firstName}
+* Parameter:-emailAddress(required),firstName(optional)
+* Response:-json
 
 
 
