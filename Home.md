@@ -6,6 +6,7 @@
 * We have considered credit card payment method for this component. It contains two different modules such as JSP Module and Service Module.
 * Environment:-
    Liferay CE Portal 7.0 GA3 , Tomcat<br/>
+
 **1. JSP Module** <br/>
 JSP Module accommodates the relevant pages to create:
  * Customer 
@@ -17,7 +18,7 @@ JSP Module accommodates the relevant pages to create:
  * Payment Page 
 
 Please note: If you have decided to create your own JSP pages, you can create it. In that case, you just need to deploy the Service Module and call the services from your own jsps.<br/>
-[2] Service Module<br/>
+2. Service Module<br/>
 Service Module accommodates services such as: 
 1) Create Transaction
 2) Cancel Transaction
