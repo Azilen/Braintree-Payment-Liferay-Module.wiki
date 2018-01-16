@@ -62,8 +62,8 @@ To implement this ready to use Braintree Payment Integration Component you need 
 1.	Download jar files for braintree Jsp module and service module from marketplace.
 2.	REST API Settings
 a.	Control Panel->System Settings->Foundation->REST Extenders
-i.	Add new configuration
-ii.	 Context paths:-/rest
+  i.	Add new configuration
+  ii.	 Context paths:-/rest
 b.	Control Panel->System Settings->Foundation->CXF Endpoints
 i.	Add Entry
 ii.	Context path:-/rest
