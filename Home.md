@@ -6,7 +6,7 @@ Braintree Payment Integration Component
 * Merchants in more than 40 countries worldwide can accept, split, and enable payments in more than 130 currencies using Braintree. It emphasizes its easy integrations, multiple payment method options (including PayPal and Venmo), simple pricing, security, and support.
 * We have considered credit card payment method for this component. It contains two different modules such as JSP Module and Service Module.
 * Environment:-
-   Liferay CE Portal 7.0 GA3 , Tomcat
+   Liferay CE Portal 7.0 GA3 , Tomcat<br/>
 [1] JSP Module 
 JSP Module accommodates the relevant pages to create:
  	Customer 
