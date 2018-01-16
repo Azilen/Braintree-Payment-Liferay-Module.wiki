@@ -78,8 +78,8 @@ ii.	Context path:-/rest
 7.	Set service fee amount from braintree_payment_integration portlet configuration page.
 Services:-
 1.	/o/rest/payment/braintree/transaction/searchByCustomer/{customerId}
-Parameter:-customerID
-Response:-Json
+        Parameter:-customerID
+        Response:-Json
 2.	/o/rest/payment/braintree/transaction/search/{transactionID}
 Parameter:-transactionID
 Response:-Json
