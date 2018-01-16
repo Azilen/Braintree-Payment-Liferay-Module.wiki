@@ -9,15 +9,15 @@ Braintree Payment Integration Component
    Liferay CE Portal 7.0 GA3 , Tomcat<br/>
 [1] JSP Module 
 JSP Module accommodates the relevant pages to create:
- 	Customer 
- 	Submerchant 
- 	Liferay User as Customer 
- 	Liferay User as Submerchant 
- 	Customer List
- 	Submerchant List 
- 	Payment Page 
+ * Customer 
+ * Submerchant 
+ * Liferay User as Customer 
+ * Liferay User as Submerchant 
+ * Customer List
+ * Submerchant List 
+ * Payment Page 
 
-Please note: If you have decided to create your own JSP pages, you can create it. In that case, you just need to deploy the Service Module and call the services from your own jsps.
+Please note: If you have decided to create your own JSP pages, you can create it. In that case, you just need to deploy the Service Module and call the services from your own jsps.<br/>
 [2] Service Module
 Service Module accommodates services such as: 
 1) Create Transaction
