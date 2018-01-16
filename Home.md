@@ -78,7 +78,7 @@ To implement this ready to use Braintree Payment Integration Component you need 
 6.	Application is deployed successfully. you can use it as per your requirement.
 7.	Set service fee amount from braintree_payment_integration portlet configuration page.
 
-Services:-
+**Services**
 1. /o/rest/payment/braintree/transaction/searchByCustomer/{customerId}
 * Parameter:-customerID
 * Response:-Json
