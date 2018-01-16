@@ -45,7 +45,7 @@ To implement this ready to use Braintree Payment Integration Component you need 
 •	Create Braintree Sandbox account
 1.	Go to https://sandbox.braintreegateway.com
 2.	Create Braintree merchant account in sandbox.
-        ![Sandbox Signup](https://github.com/Azilen/Braintree-Payment-Liferay-Module/blob/Braintree_Component/Images/signup_sandbox.png)
+        ![Sandbox Signup](https://github.com/Azilen/Braintree-Payment-Liferay-Module/blob/master/Images/signup_sandbox.png)
 3.	Copy merchant account keys(Environment,MerchantID,Private Key,Public Key).
 4.	If you don't want to use default merchant account, then create new master merchant account by selecting 'Make this my default merchant account'.
         ![New merchant account](https://github.com/Azilen/Braintree-Payment-Liferay-Module/blob/Braintree_Component/Images/create_master_merchant.png)
