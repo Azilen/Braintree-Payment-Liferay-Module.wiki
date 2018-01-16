@@ -1,13 +1,12 @@
-Title: Braintree Payment Integration Component for Liferay7 
 
-Braintree Payment Integration Component 
+                                        Braintree Payment Integration Component 
 * This component provides an ability to connect braintree payment gateway integration with Liferay 7.
 * Braintree provides the global commerce tools that are required to build businesses, accept payments, and enable commerce into the applications. It is the simplest way to get paid for your great ideas -- across any device, and through almost any payment method.
 * Merchants in more than 40 countries worldwide can accept, split, and enable payments in more than 130 currencies using Braintree. It emphasizes its easy integrations, multiple payment method options (including PayPal and Venmo), simple pricing, security, and support.
 * We have considered credit card payment method for this component. It contains two different modules such as JSP Module and Service Module.
 * Environment:-
    Liferay CE Portal 7.0 GA3 , Tomcat<br/>
-**[1]JSP Module **<br/>
+[1]JSP Module <br/>
 JSP Module accommodates the relevant pages to create:
  * Customer 
  * Submerchant 
@@ -18,7 +17,7 @@ JSP Module accommodates the relevant pages to create:
  * Payment Page 
 
 Please note: If you have decided to create your own JSP pages, you can create it. In that case, you just need to deploy the Service Module and call the services from your own jsps.<br/>
-[2] Service Module
+[2] Service Module<br/>
 Service Module accommodates services such as: 
 1) Create Transaction
 2) Cancel Transaction
