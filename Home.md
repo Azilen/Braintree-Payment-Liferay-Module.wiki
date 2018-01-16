@@ -7,7 +7,7 @@ Braintree Payment Integration Component
 * We have considered credit card payment method for this component. It contains two different modules such as JSP Module and Service Module.
 * Environment:-
    Liferay CE Portal 7.0 GA3 , Tomcat<br/>
-[1] JSP Module 
+**[1]JSP Module **<br/>
 JSP Module accommodates the relevant pages to create:
  * Customer 
  * Submerchant 
