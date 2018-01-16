@@ -41,8 +41,8 @@ Service Module accommodates services such as:
 18) Liferay Active Users list
 
 
-How to implement Braintree Payment Integration Component? 
-To implement this ready to use Braintree Payment Integration Component you need to follow the following simple steps. 
+**How to implement Braintree Payment Integration Component? **<br/>
+To implement this ready to use Braintree Payment Integration Component you need to follow the following simple steps. <br/>
 •	Create Braintree Sandbox account
 1.	Go to https://sandbox.braintreegateway.com
 2.	Create Braintree merchant account in sandbox.
