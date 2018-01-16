@@ -61,25 +61,25 @@ To implement this ready to use Braintree Payment Integration Component you need 
 •	Deploy application jar files
 1.	Download jar files for braintree Jsp module and service module from marketplace.
 2.	REST API Settings
-a.	Control Panel->System Settings->Foundation->REST Extenders
-  i.	Add new configuration
-  ii.	 Context paths:-/rest
-b.	Control Panel->System Settings->Foundation->CXF Endpoints
-i.	Add Entry
-ii.	Context path:-/rest
+  1.  	Control Panel->System Settings->Foundation->REST Extenders
+    * 	Add new configuration
+    * 	 Context paths:-/rest
+  2.	Control Panel->System Settings->Foundation->CXF Endpoints
+    * 	Add Entry
+    * 	Context path:-/rest
 3.	Put below properties of merchant account keys in portal-ext.properties
-•	BT_ENVIRONMENT
-•	BT_MERCHANT_ID
-•	BT_PUBLIC_KEY
-•	BT_PRIVATE_KEY
+  * 	BT_ENVIRONMENT
+  * 	BT_MERCHANT_ID
+  * 	BT_PUBLIC_KEY
+  * 	BT_PRIVATE_KEY
 4.	Put Jar files for braintree_payment_integration and braintree-payment-rest-api modules in deploy folder of your liferay7 server.
 5.	Restart server.
 6.	Application is deployed successfully. you can use it as per your requirement.
 7.	Set service fee amount from braintree_payment_integration portlet configuration page.
 Services:-
 1.	/o/rest/payment/braintree/transaction/searchByCustomer/{customerId}
-        Parameter:-customerID
-        Response:-Json
+  *     Parameter:-customerID
+  *     Response:-Json
 2.	/o/rest/payment/braintree/transaction/search/{transactionID}
 Parameter:-transactionID
 Response:-Json
