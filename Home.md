@@ -48,15 +48,15 @@ To implement this ready to use Braintree Payment Integration Component you need 
         ![Sandbox Signup](https://github.com/Azilen/Braintree-Payment-Liferay-Module/blob/master/Images/signup_sandbox.png)
 3.	Copy merchant account keys(Environment,MerchantID,Private Key,Public Key).
 4.	If you don't want to use default merchant account, then create new master merchant account by selecting 'Make this my default merchant account'.
-        ![New merchant account](https://github.com/Azilen/Braintree-Payment-Liferay-Module/blob/Braintree_Component/Images/create_master_merchant.png)
+        ![New merchant account](https://github.com/Azilen/Braintree-Payment-Liferay-Module/blob/master/Images/create_master_merchant.png)
 
 5.	You can see list of customer details from Vault->select start and end date->search.
-        ![Customers](https://github.com/Azilen/Braintree-Payment-Liferay-Module/blob/Braintree_Component/Images/sandbox_customers.png)
+        ![Customers](https://github.com/Azilen/Braintree-Payment-Liferay-Module/blob/master/Images/sandbox_customers.png)
  
 6.	You can see list of merchant details from Account->Merchant account info->View all merchant accounts. 
-        ![Merchants](https://github.com/Azilen/Braintree-Payment-Liferay-Module/blob/Braintree_Component/Images/sandbox_merchants.png)
+        ![Merchants](https://github.com/Azilen/Braintree-Payment-Liferay-Module/blob/master/Images/sandbox_merchants.png)
 7.	You can see list of transactions from Transactions->Select start and end date->Search.
-        ![Transactions](https://github.com/Azilen/Braintree-Payment-Liferay-Module/blob/Braintree_Component/Images/sandbox_transactions.png)
+        ![Transactions](https://github.com/Azilen/Braintree-Payment-Liferay-Module/blob/master/Images/sandbox_transactions.png)
 
 •	Deploy application jar files
 1.	Download jar files for braintree Jsp module and service module from marketplace.
