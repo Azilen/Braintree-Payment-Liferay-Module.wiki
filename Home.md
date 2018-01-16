@@ -43,7 +43,7 @@ Service Module accommodates services such as:
 
 How to implement Braintree Payment Integration Component?<br/>
 To implement this ready to use Braintree Payment Integration Component you need to follow the following simple steps. <br/>
-*** 	Create Braintree Sandbox account**
+** 	Create Braintree Sandbox account**
 1.	Go to https://sandbox.braintreegateway.com
 2.	Create Braintree merchant account in sandbox.
         ![Sandbox Signup](https://github.com/Azilen/Braintree-Payment-Liferay-Module/blob/master/Images/signup_sandbox.png)
@@ -59,7 +59,7 @@ To implement this ready to use Braintree Payment Integration Component you need 
 7.	You can see list of transactions from Transactions->Select start and end date->Search.
         ![Transactions](https://github.com/Azilen/Braintree-Payment-Liferay-Module/blob/master/Images/sandbox_transactions.png)
 
-* 	**Deploy application jar files**
+ 	**Deploy application jar files**
 1.	Download jar files for braintree Jsp module and service module from marketplace.
 2.	REST API Settings<br/>
  [1] Control Panel->System Settings->Foundation->REST Extenders
